@@ -1,0 +1,7 @@
+project_id = "nutrisnap"
+
+[functions.analyze-meal]
+verify_jwt = true
+
+[functions.nutrition-chat]
+verify_jwt = true
